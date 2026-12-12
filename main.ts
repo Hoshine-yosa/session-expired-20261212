@@ -1,7 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// Everything vanished together, so the punchline lands last.
 const line =
-  "Your session has expired, along with the 47-minute form, the attachment it swore was uploaded, and all memory of which password variant worked. Please log in again.";
+  "Please log in again: your session expired, taking the 47-minute form, its 'uploaded' attachment, and your one working password into witness protection.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
